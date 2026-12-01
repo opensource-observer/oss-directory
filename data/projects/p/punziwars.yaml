@@ -1,0 +1,323 @@
+version: 7
+name: punziwars
+display_name: PUNZI WARS
+description: 64 immutable, ownerless bonding-curve token markets on 21 chains (plus Base), competing on one leaderboard for one throne. A game and an on-chain experiment.
+websites:
+  - url: https://punzi.xyz
+github:
+  - url: https://github.com/PUNZIWARS
+blockchain:
+  - address: "0x4799cDCb8D9635AEBfEcCD691cE2fC0553badA55"
+    name: Native Factory
+    networks:
+      - mainnet
+      - optimism
+      - base
+      - arbitrum_one
+      - linea
+      - mantle
+      - matic
+    tags:
+      - contract
+      - factory
+  - address: "0x2ACF1148E206Fb9608529ea9Afa540eB75Bada55"
+    name: ERC-20 Factory
+    networks:
+      - mainnet
+      - optimism
+      - base
+      - arbitrum_one
+      - linea
+      - mantle
+      - matic
+    tags:
+      - contract
+      - factory
+  - address: "0x5cbeF3B831FEe9Ce7CC782b17eDC0f5a55badA55"
+    name: Support Solver
+    networks:
+      - mainnet
+      - optimism
+      - base
+      - arbitrum_one
+      - linea
+      - mantle
+      - matic
+    tags:
+      - contract
+  - address: "0x43dB3eeBF0A293666aD1c9085E1B98c972BadA55"
+    name: PUNZI-AAVE
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xa19A0a911969CCF29e223Ae32F5c88A5E4baDA55"
+    name: PUNZI-APE
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xF4E00674B69B7c3cCD309A8cd638699022badA55"
+    name: PUNZI-ATH
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xA603265D994523E0F904f9d7f4D8499b91bada55"
+    name: PUNZI-AXS
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x9DD13167C7488a190b55E744E464494b71badA55"
+    name: PUNZI-BAT
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xD878DDc4b6e1E51a2d9C174688925c4e16BaDA55"
+    name: PUNZI-COMP
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x2664DdbEAA1a179759163046008A5172d9BADA55"
+    name: PUNZI-CRV
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x5977644E7A3aEaA2349598D22039547970BadA55"
+    name: PUNZI-crvUSD
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x130FBF7fd35054eC6a7aE2189d9F3db51fbaDa55"
+    name: PUNZI-CVX
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xE31B153572Ff16fdF060a0DEa69CDf5239baDa55"
+    name: PUNZI-DAI
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x928590e1dDF9495511a97Ec66159696035bADa55"
+    name: PUNZI-DEXE
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xB5454984f33Ef090eD21b0e48d805B5BdFBAda55"
+    name: PUNZI-ENA
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x308FF3DBEcC430E3cE27772998274B4eEdbaDa55"
+    name: PUNZI-ENS
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x1F217Bc708a4EFb5f484e0c710cB2bbe05BADA55"
+    name: PUNZI-ETH
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xa1f3D384142499E5B6Df4C6a7AEb58097abADA55"
+    name: PUNZI-ETHFI
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x7751c3fAC2C3212628eEDb11C2abB098a2badA55"
+    name: PUNZI-FET
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x3DE3E5ee56EB1D5aA43110FCb1a95c8ca8baDA55"
+    name: PUNZI-GHO
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x16Ff3E1Bcd11a7C3237d566D41E8f33E2DbaDA55"
+    name: PUNZI-GRT
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xF5536084B7d3042390108Ad90AF0935Fa3badA55"
+    name: PUNZI-JASMY
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xA15166D2e1001e4A8D97C97cf9AC447dB7badA55"
+    name: PUNZI-LDO
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x66a4362c273ABc8d75E54567bA1D890237bAdA55"
+    name: PUNZI-LINK
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xdD45Fad9abD11154EE8595B630b7164084bADA55"
+    name: PUNZI-ONDO
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x369074C717Bf1DAf54c568F1CDeb3f8D2abada55"
+    name: PUNZI-PAXG
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xE08E1D62044B47436c1B768C07d1acb7b3bADA55"
+    name: PUNZI-PENDLE
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xe6f24A35afCd54a9f995EFe7D7b4792fDCbaDa55"
+    name: PUNZI-PEPE
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xA3839d81a746021b6d1d9E66E8b52F578dBaDA55"
+    name: PUNZI-QNT
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x5e6decE7B831CFd2bdfa28e01C8754b9f3bAdA55"
+    name: PUNZI-SAND
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x9566aA00e0067311462F1A815529DCCD1aBAda55"
+    name: PUNZI-SHIB
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x505D9B85b6e09649466abC52eA1f91fe53BAda55"
+    name: PUNZI-SKY
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x38d4A417eBb43EEB6F45dD8a08248f1Ea7BAdA55"
+    name: PUNZI-stETH
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x960081889915A364e6c69D383890c7AE1BBAda55"
+    name: PUNZI-UNI
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x4E5f6071d97FB5cd683411bFf7C6ab4637BADA55"
+    name: PUNZI-USDC
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x9C87C3D96E64ebC5c8b8571986304E1cD5bADa55"
+    name: PUNZI-USDe
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0xF97d6Ee15353dFB543F82132295a99AC62BAdA55"
+    name: PUNZI-USDS
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x858DA1B54442092df3562aD5C27781a445BAdA55"
+    name: PUNZI-WBTC
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x602B3E7dF6179565aF6Ca5f0c53d56A303bADa55"
+    name: PUNZI-XAUT
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x254a073b6A7951A5154544590d5c98115aBAdA55"
+    name: PUNZI-YFI
+    networks:
+      - mainnet
+    tags:
+      - contract
+  - address: "0x3bEd315ddc56700F55b24810c96bE426b3bADA55"
+    name: PUNZI-OP
+    networks:
+      - optimism
+    tags:
+      - contract
+  - address: "0x5e2659344981790C5A6a108351256B18cFbADA55"
+    name: PUNZI-WLD
+    networks:
+      - optimism
+    tags:
+      - contract
+  - address: "0x328D6ce28ad4dC22D0cFF44b28aF7f5d02BADA55"
+    name: PUNZI-AERO
+    networks:
+      - base
+    tags:
+      - contract
+  - address: "0x3875464d3A9d463Cef515EE24E97f6Bff3BADa55"
+    name: PUNZI-cbBTC
+    networks:
+      - base
+    tags:
+      - contract
+  - address: "0x4191Ca6d34eFaE00c7CA8f85A366C7B5F2baDA55"
+    name: PUNZI-VIRTUAL
+    networks:
+      - base
+    tags:
+      - contract
+  - address: "0x9118707e9CC4C52b6bF4C3Beea6676dCddbAda55"
+    name: PUNZI-ARB
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+  - address: "0xb7c89A4f625F19854dfF1404493AE84E78BadA55"
+    name: PUNZI-LINEA
+    networks:
+      - linea
+    tags:
+      - contract
+  - address: "0x2BfDcE8FEf5bb2834b00869B3b3b2d9222baDA55"
+    name: PUNZI-MNT
+    networks:
+      - mantle
+    tags:
+      - contract
+  - address: "0x332bAb539cF598c83b466c53688691840eBADa55"
+    name: PUNZI-POL
+    networks:
+      - matic
+    tags:
+      - contract
