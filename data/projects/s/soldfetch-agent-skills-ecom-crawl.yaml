@@ -1,0 +1,9 @@
+version: 7
+name: soldfetch-agent-skills-ecom-crawl
+display_name: SoldFetch Agent Skills
+description: MIT-licensed agent skill for researching public eBay listings through SoldFetch MCP or REST.
+websites:
+  - url: https://soldfetch.com
+  - url: https://docs.soldfetch.com/guides/ai-agents
+github:
+  - url: https://github.com/ecom-crawl/soldfetch-agent-skills
