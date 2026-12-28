@@ -1,8 +1,21 @@
 version: 7
 name: achivx-com
 display_name: ACHIVX
-description: ACHIVX builds stablecoin settlement telemetry and agent-payment tools, including a multi-chain stablecoin explorer, an x402 payment scanner and a points-based reward system. Its ACHIVX token is deployed on Ethereum, Arbitrum One, OP Mainnet and Base.
+description: ACHIVX builds Stablecoin Scanner and x402scan. Stablecoin Scanner tracks transfers, issuer freezes and sanctioned addresses across multiple networks. x402scan indexes service prices, availability and onchain payment settlements on Base, Base Sepolia and Solana. Both expose read-only data through REST, MCP and A2A. ACHIVX also runs a points-based reward system. Its token is deployed on Ethereum, Arbitrum One, OP Mainnet and Base.
 websites:
   - url: https://achivx.com
+  - url: https://stablescan.achivx.com
+  - url: https://stablescan.achivx.com/index.md
+  - url: https://stablescan.achivx.com/openapi.json
+  - url: https://stablescan.achivx.com/agents.md
+  - url: https://stablescan.achivx.com/.well-known/agent-card.json
+  - url: https://x402scan.achivx.com
+  - url: https://x402scan.achivx.com/agents.md
+  - url: https://x402scan.achivx.com/v1/methodology
+  - url: https://x402scan.achivx.com/.well-known/agent-card.json
 github:
   - url: https://github.com/ACHIVX-COM
+comments:
+  - "Stablecoin Scanner MCP endpoint: https://stablescan.achivx.com/mcp"
+  - "x402scan MCP endpoint: https://x402scan.achivx.com/mcp"
+  - "x402scan A2A endpoint: https://x402scan.achivx.com/a2a"
