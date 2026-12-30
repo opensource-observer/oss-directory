@@ -1,0 +1,11 @@
+version: 7
+name: agent-desk-yellowstake
+display_name: Agent Desk
+description: >-
+  JavaScript rules engine, cited U.S. telemarketing rules data, and MCP server for evaluating supplied insurance outreach inputs against configured consent, Do Not Call, and calling-hour rules. It is a planning aid and relies on caller-provided records.
+websites:
+  - url: https://yellowstake.com/tools/agent-desk
+github:
+  - url: https://github.com/yellowstake/agent-desk
+npm:
+  - url: https://www.npmjs.com/package/@yellowstake/agent-desk
