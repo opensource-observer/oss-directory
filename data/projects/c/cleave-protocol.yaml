@@ -31,12 +31,6 @@ blockchain:
     tags:
       - contract
     name: Cleave Cross-Chain Router
-  - address: "0x436ac858fd25706a8380b8afb38bc7538b852409"
-    networks:
-      - mainnet
-    tags:
-      - contract
-    name: Cleave Composer
   - address: "0xb08f28a3575805ee1e3729fc19ab7e869cbaf563"
     networks:
       - optimism
@@ -57,24 +51,12 @@ blockchain:
     tags:
       - contract
     name: Cleave Cross-Chain Router
-  - address: "0xab708aed94a07b9da06d92b4796988ee6ed0d32c"
-    networks:
-      - optimism
-    tags:
-      - contract
-    name: Cleave Composer
   - address: "0x545fef65c37ecee32309d879abafaa959e9f114c"
     networks:
       - base
     tags:
       - contract
     name: Cleave Cross-Chain Router
-  - address: "0x58b73b40b5ed797833955397df989aa2dedd50a4"
-    networks:
-      - base
-    tags:
-      - contract
-    name: Cleave Composer
   - address: "0x5b4a223d8489a3b97d4ebe8fe93c6a7ac3ec1ad6"
     networks:
       - matic
@@ -94,12 +76,6 @@ blockchain:
     tags:
       - contract
     name: Cleave Cross-Chain Router
-  - address: "0x6cbc5c7aa249edd719001786b6e0a07d44027693"
-    networks:
-      - matic
-    tags:
-      - contract
-    name: Cleave Composer
   - address: "0x4052700f83324be5710d187b7bbea9837dffa8fc"
     networks:
       - arbitrum_one
@@ -112,9 +88,3 @@ blockchain:
     tags:
       - contract
     name: Cleave Measured Swap
-  - address: "0xe484191bff3e4ded3520d1d8e0fcf098caef4ce4"
-    networks:
-      - arbitrum_one
-    tags:
-      - contract
-    name: Cleave Composer
