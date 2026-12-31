@@ -1,0 +1,20 @@
+version: 7
+name: btcmigrationkit
+display_name: BTC Migration Kit
+description: Open-source tools that classify the unspent outputs of a Bitcoin wallet under BIP 362, by whether the chain already shows their public key, and prepare unsigned PSBTs to move the exposed ones with the signer already in use.
+websites:
+  - url: https://btcmigrationkit.com
+github:
+  - url: https://github.com/btcmigrationkit
+npm:
+  - url: https://www.npmjs.com/package/@btcmigrationkit/wasm
+crates:
+  - url: https://crates.io/crates/bmk-core
+  - url: https://crates.io/crates/bmk-custody
+  - url: https://crates.io/crates/bmk-finalize
+  - url: https://crates.io/crates/bmk-inputs
+  - url: https://crates.io/crates/bmk-ops
+  - url: https://crates.io/crates/bmk-plan
+  - url: https://crates.io/crates/bmk-psbt
+  - url: https://crates.io/crates/bmk-scan
+  - url: https://crates.io/crates/bmk-transport
