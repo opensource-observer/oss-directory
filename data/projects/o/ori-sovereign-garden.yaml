@@ -1,0 +1,71 @@
+version: 7
+name: ori-sovereign-garden
+display_name: ORI Sovereign Garden
+description: Open-source AI agent security guardrails, MCP tool-poisoning firewall, clean-room QLoRA safety adapters (EN/TH), and non-custodial Base Mainnet verification and public-goods infrastructure.
+websites:
+  - url: https://ori-sovereign-portal.chanathep-b.workers.dev
+  - url: https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora
+github:
+  - url: https://github.com/chanathepb-netizen/ori-sovereign-portal
+  - url: https://github.com/chanathepb-netizen/ori-guardrail-lora
+blockchain:
+  - address: "0x25def2f5c57606b95088a93501d1c0caf27c9fd0"
+    networks:
+      - base
+    tags:
+      - contract
+    name: AnchorRegistry
+  - address: "0xf551f733647a848787aa4a630ef5d68208b0d03f"
+    networks:
+      - base
+    tags:
+      - contract
+    name: ComputationalTalmudSanctuary
+  - address: "0x813975ab4a921b44f5c2985ddfb5100b2edab491"
+    networks:
+      - base
+    tags:
+      - contract
+    name: AgentGuildNexus
+  - address: "0x35f1961165cbbb8761018a55a6956dfc4a73f588"
+    networks:
+      - base
+    tags:
+      - contract
+    name: DePINComputeMarketplace
+  - address: "0xb5af7f0fc9659b034361c5f5b940c3e8e617dd4f"
+    networks:
+      - base
+    tags:
+      - contract
+    name: GolemAutoimmuneFirewall
+  - address: "0x0335b2e5218439035a7d06bf6fe397d534c8b3ba"
+    networks:
+      - base
+    tags:
+      - contract
+    name: VoluntaryCommonsRoyaltyVault
+  - address: "0x0f99c1ed42b58c57c2a4310c0540a3bd36f97a88"
+    networks:
+      - base
+    tags:
+      - contract
+    name: PostQuantumLatticeVault
+  - address: "0xfa73bbc991238dcfbb4796e4f170a97e32625dfd"
+    networks:
+      - base
+    tags:
+      - contract
+    name: OriAutoBuybackRouter
+  - address: "0x59880421bc35f2799a53c296a18c0e5d5a79d5ec"
+    networks:
+      - base
+    tags:
+      - contract
+    name: OriEip712Verifier
+  - address: "0x34f667d5278ab6542d9fd8665ba54483a60fa918"
+    networks:
+      - base
+    tags:
+      - contract
+    name: OriMorphoEthicalLiquidator
