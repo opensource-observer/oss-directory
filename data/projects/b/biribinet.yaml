@@ -12,3 +12,27 @@ social:
     - url: https://x.com/biribitoken
 github:
   - url: https://github.com/BiribiNet/contracts
+defillama:
+  - url: https://defillama.com/protocol/biribi
+blockchain:
+  - address: "0x5f9332b04b2590850c7681850ca445ddf7f64aa9"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: Biribi BRB bankroll vault
+  - address: "0x46206b1c1fc631fd6fcf2aa2503f9cb022da96ba"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: Biribi USDC bankroll vault
+  - address: "0x137dd55e422b1881ad1566ce21e2e4f393bb37b2"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: Biribi DAI bankroll vault
