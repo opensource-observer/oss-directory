@@ -1,0 +1,28 @@
+version: 7
+name: wireseal
+display_name: Wireseal
+description: Open-source AI API gateway unifying recurring zero-card $0.00 free AI providers and 0%-markup BYOK behind OpenAI, Anthropic, Responses, and MCP endpoints with Ed25519 receipts and an RFC 6962 C2SP Merkle transparency log.
+websites:
+  - url: https://wireseal.dev
+social:
+  twitter:
+    - url: https://x.com/Wireseal
+github:
+  - url: https://github.com/arshiaxbt/wireseal
+npm:
+  - url: https://www.npmjs.com/package/@wireseal/shared
+  - url: https://www.npmjs.com/package/@wireseal/sdk
+  - url: https://www.npmjs.com/package/@wireseal/ai-sdk-provider
+  - url: https://www.npmjs.com/package/@wireseal/cli
+  - url: https://www.npmjs.com/package/wireseal-verify
+pypi:
+  - url: https://pypi.org/project/wireseal
+blockchain:
+  - address: "0xcd0b67a61e5e8f4616c19e421e929813b6d947df"
+    networks:
+      - mainnet
+      - optimism
+    tags:
+      - eoa
+      - wallet
+    name: 0xarshia.eth
