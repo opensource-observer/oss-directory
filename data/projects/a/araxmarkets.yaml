@@ -1,0 +1,77 @@
+version: 7
+name: araxmarkets
+display_name: AraX Markets
+description: AraX Markets is a venue for dated futures on agricultural price indices on Arbitrum One.
+websites:
+  - url: https://www.araxmarkets.com/
+github:
+  - url: https://github.com/araxmarkets
+blockchain:
+  - address: "0x8dcf40bb4af6b299cda73486c9f113d756875b6f"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+    name: CollateralVault
+  - address: "0xd34e09c0c959243c9dd8383ef286bb8300e59ad6"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: MarginEngine
+  - address: "0x07e840a91884b2cfce1224e339dc7a5c802c0ced"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: ClobVenue
+  - address: "0xe8322254c5d60352b2f8501b7a9f391ae1441b6e"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: RfqVenue
+  - address: "0x5919036296905c51e10a679e7b00180c7a370c67"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: LiquidationModule
+  - address: "0x94d2da030055672d0471371718cf4f58899c24e4"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: SettlementModule
+  - address: "0x5f5230e2e86d7c1f6c60bad026c8d88886f2640d"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: ProductRegistry
+  - address: "0x0ab9a640969769fa677577c0587fa30fdcf99bbd"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: AccessGate
+  - address: "0x282404adc6235eec8975540dacefabf8309069b3"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+      - proxy
+    name: IndexOracleAdapter
+  - address: "0x1d3d5dbbf6c00627a182709a6268da8f9c9b51f8"
+    networks:
+      - arbitrum_one
+    tags:
+      - contract
+    name: AraXTimelock
