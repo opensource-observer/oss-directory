@@ -1,0 +1,32 @@
+version: 7
+name: bitcoin-2050
+display_name: Bitcoin 2050
+description: A Bitcoin full node written in Rust, its libraries, and SHRINCS post-quantum signatures in C and Rust with machine-checked proofs of their verification.
+websites:
+  - url: https://bitcoin2050.org
+github:
+  - url: https://github.com/bitcoin-2050
+crates:
+  - url: https://crates.io/crates/bitcoin2050-block-codec
+  - url: https://crates.io/crates/bitcoin2050-block-files
+  - url: https://crates.io/crates/bitcoin2050-block-template
+  - url: https://crates.io/crates/bitcoin2050-compact-encoding
+  - url: https://crates.io/crates/bitcoin2050-consensus
+  - url: https://crates.io/crates/bitcoin2050-ipc
+  - url: https://crates.io/crates/bitcoin2050-mempool-cluster
+  - url: https://crates.io/crates/bitcoin2050-miniscript
+  - url: https://crates.io/crates/bitcoin2050-obfuscation
+  - url: https://crates.io/crates/bitcoin2050-p2p
+  - url: https://crates.io/crates/bitcoin2050-p521-schnorr
+  - url: https://crates.io/crates/bitcoin2050-partial-archives
+  - url: https://crates.io/crates/bitcoin2050-primitives
+  - url: https://crates.io/crates/bitcoin2050-private-line
+  - url: https://crates.io/crates/bitcoin2050-script
+  - url: https://crates.io/crates/bitcoin2050-shrincs
+  - url: https://crates.io/crates/bitcoin2050-snapshot
+  - url: https://crates.io/crates/bitcoin2050-swiftsync
+  - url: https://crates.io/crates/bitcoin2050-timed-stream
+  - url: https://crates.io/crates/bitcoin2050-utxo-store
+  - url: https://crates.io/crates/bitcoin2050-validation
+  - url: https://crates.io/crates/bitcoin2050-zmtp
+  - url: https://crates.io/crates/bitcoin2050-zstd
